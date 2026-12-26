@@ -78,4 +78,3 @@ function tick(){let s=Math.max(0,Math.floor((end-Date.now())/1000));
 $('#count').innerHTML=[['days',86400],['hours',3600],['minutes',60],['seconds',1]].map(([n,v])=>{const x=Math.floor(s/v);s%=v;return`<div><b>${x}</b>${n}</div>`}).join('')}
 tick();setInterval(tick,1000);
 [["badi adob","OxrshnZoBRU"],["TUL8TE - Men Gheir Kalam | تووليت - من غير كلام","7kzUzOLHPew"],["Layla - Cairokee","XssakiLXCws"],["Hamaki - Yally Zaalan | حماقي - ياللي زعلان","qnmK1_iQpnE"],["TUL8TE - LEH BENKHABY | توو ليت - ليه بنخبي و مش بنقول","Qql25KzCDbk"]].forEach(([n,id])=>{const a=make('a',make('li',$('#songs')));a.href='https://www.youtube.com/watch?v='+id;a.target='_blank';a.rel='noopener';const p=make('span',a);p.className='p';p.textContent='▶';make('span',a).textContent=n});
-</script></body></html>
