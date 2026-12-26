@@ -1,4 +1,5 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>A little something for you</title>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>A little something for you</title>
 <meta name="claude:search" content="A romantic gift page: a heart passcode, a flower burst, a polaroid photo wall, a typed love letter, a birthday countdown and a list of songs, in deep red.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Caveat:wght@500&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
